@@ -86,37 +86,6 @@ function Contact() {
           </div>
         </div>
 
-        <div className="mt-6">
-          <div className="text-center">
-            <div className="flex items-center justify-center gap-2 text-gold">
-              <MapPin className="w-3.5 h-3.5" />
-              <span className="text-[10px] uppercase tracking-[0.2em]">Office location map</span>
-            </div>
-            <p className="mt-1 text-sm font-display font-bold text-navy">
-              TSI Adjusters Inc, Pinellas Park, FL
-            </p>
-          </div>
-          <div className="mt-3 overflow-hidden rounded-xl border border-border bg-card">
-            <iframe
-              title="Map of the TSI Adjusters office in Pinellas Park, FL"
-              src="https://maps.google.com/maps?q=TSI%20Adjusters%20Inc,%2010675%2066th%20St,%20Pinellas%20Park,%20FL%2033782&t=m&z=16&output=embed&iwloc=near"
-              className="w-full h-72 md:h-80 block"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-            />
-          </div>
-          <p className="mt-3 text-center text-sm">
-            <a
-              href="https://www.google.com/maps/place/TSI+Adjusters+Inc/@27.8689403,-82.728539,17z/data=!3m1!4b1!4m6!3m5!1s0x88c2c3270f3b2f2d:0xc0a5c4d29074f767!8m2!3d27.8689403!4d-82.728539!16s%2Fg%2F1wk6_k99"
-              target="_blank"
-              rel="noreferrer"
-              className="text-gold hover:underline font-medium"
-            >
-              View TSI Adjusters Inc on Google Maps →
-            </a>
-          </p>
-        </div>
       </section>
     </>
   );
